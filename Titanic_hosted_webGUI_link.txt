@@ -1,0 +1,6 @@
+Name: Ayinuola Adedolapo
+Matric Number: 23CG034045
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: [Link from Render/Streamlit/etc]
+GitHub repository link: [Your GitHub Repo Link]
